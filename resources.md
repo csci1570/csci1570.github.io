@@ -14,7 +14,7 @@ Here are a few optional books that will occasionally be used for the course. Non
 * *Algorithms Illuminated: Omnibus Edition* by Tim Roughgarden.
 
 ## LaTeX
-LaTeX (pronounced LAY-tek or LAH-tek) is the standard typesetting program used across CS/Math/etc for creating beautiful PDFs. You should use LaTeX to type up your homework solutions. It is really good at letting you use commands for mathematical symbols and turning your solution into a PDF.
+LaTeX (pronounced LAY-tek or LAH-tek) is the standard typesetting program used across CS/Math/etc. for creating beautiful PDFs. You should use LaTeX to type up your homework solutions. It is really good at letting you use commands for mathematical symbols and turning your solution into a PDF.
 
 There are many free LaTeX editors available online. Here are two easy-to-use editors:
 * [Overleaf](https://www.overleaf.com/) (recommended) is a free, web-based LaTeX editor that lets you see a preview of your compiled PDF as you type. You can also easily add collaborators. No installation is required (and you get a free Pro subscription with your Brown email). We'll also provide an Overleaf template for each homework.
