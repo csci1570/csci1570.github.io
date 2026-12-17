@@ -47,8 +47,8 @@ nav_order: 2
 | 20 | Nov 19 (Thurs) | Linear Programming Duality | |
 | 21 | Nov 24 (Tues) | Pre-Recorded Class (Thanksgiving) | |
 | - | Nov 26 (Thurs) | No Class (Thanksgiving) | |
-| 22 | Dec 01 (Tues) | | |
-| 23 | Dec 03 (Thurs) | | |
+| 22 | Dec 01 (Tues) | Clustering | |
+| 23 | Dec 03 (Thurs) | Color-Coding for Finding Paths | |
 | 24 | Dec 08 (Tues) | Course Recap | |
 | | Dec 10 (Thurs) | | |
 | | Dec 14 (Mon) | Final Exam | |
